@@ -1,0 +1,88 @@
+// =========================================================
+// Venus & Nike Ecuador · Datos de productos
+// Diseño Web · Semana 8 · Sistemas de maquetación con Astro
+// =========================================================
+
+export const productos = [
+  {
+    id: 1,
+    nombre: "Zapatos Venus Escolar Negro",
+    categoria: "Calzado Venus",
+    precio: 24.99,
+    imagen: "/img/venus-escolar.svg",
+    descripcion: "Calzado escolar ecuatoriano de alta resistencia con suela antideslizante.",
+    destacado: true,
+  },
+  {
+    id: 2,
+    nombre: "Zapatillas Venus Lona Clásico",
+    categoria: "Calzado Venus",
+    precio: 19.5,
+    imagen: "/img/venus-lona.svg",
+    descripcion: "Diseño tradicional en lona transpirable y planta de caucho vulcanizado.",
+    destacado: true,
+  },
+  {
+    id: 3,
+    nombre: "Camiseta Nike Dri-FIT Academy",
+    categoria: "Ropa Nike",
+    precio: 38.0,
+    imagen: "/img/nike-camiseta.svg",
+    descripcion: "Tejido ligero que capilariza el sudor para entrenamiento diario.",
+    destacado: true,
+  },
+  {
+    id: 4,
+    nombre: "Sudadera Nike Sportswear Tech",
+    categoria: "Ropa Nike",
+    precio: 89.9,
+    imagen: "/img/nike-sudadera.svg",
+    descripcion: "Abrigo con capucha de tejido Fleece suave y corte atlético.",
+    destacado: false,
+  },
+  {
+    id: 5,
+    nombre: "Deportivos Venus Runner Pro",
+    categoria: "Calzado Venus",
+    precio: 32.0,
+    imagen: "/img/venus-deportivo.svg",
+    descripcion: "Tenis ligeros fabricados en Ecuador para educación física y caminata.",
+    destacado: false,
+  },
+  {
+    id: 6,
+    nombre: "Short Nike Challenger 7"",
+    categoria: "Ropa Nike",
+    precio: 42.5,
+    imagen: "/img/nike-short.svg",
+    descripcion: "Pantaloneta deportiva con paneles de malla para máxima ventilación.",
+    destacado: false,
+  },
+  {
+    id: 7,
+    nombre: "Gorra Nike Club Unstructured",
+    categoria: "Accesorios",
+    precio: 26.0,
+    imagen: "/img/nike-gorra.svg",
+    descripcion: "Gorra de sarga de algodón lavado con logotipo bordado y cierre ajustable.",
+    destacado: false,
+  },
+  {
+    id: 8,
+    nombre: "Mochila Nike Brasilia 9.5",
+    categoria: "Equipamiento",
+    precio: 49.99,
+    imagen: "/img/nike-mochila.svg",
+    descripcion: "Compartimento amplio acolchado para portátil y bolsillo ventilado para calzado.",
+    destacado: false,
+  },
+  {
+    id: 9,
+    nombre: "Pack 3 Medias Venus Algodón",
+    categoria: "Complementos",
+    precio: 7.5,
+    imagen: "/img/venus-medias.svg",
+    descripcion: "Medias escolares y deportivas de algodón peinado con refuerzo en talón.",
+    destacado: false,
+  },
+];

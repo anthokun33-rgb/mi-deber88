@@ -1,0 +1,45 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ProductCard from "../components/ProductCard.astro";
+import { productos } from "../data/productos.js";
+
+const destacados = productos.filter((p) => p.destacado);
+---
+
+<Layout titulo="Inicio" descripcion="Calzado Zapatos Venus Ecuador y Ropa Deportiva Nike">
+  <section class="hero">
+    <h1>Zapatos Venus Ecuador &amp; Ropa Nike</h1>
+    <p>
+      Combina la resistencia del calzado tradicional ecuatoriano Venus con el
+      rendimiento y estilo deportivo de la indumentaria original Nike.
+    </p>
+    <a class="boton" href="/productos">Ver catálogo completo</a>
+  </section>
+
+  <h2>Productos destacados</h2>
+  <div class="grilla">
+    {destacados.map((producto) => <ProductCard {...producto} />)}
+  </div>
+</Layout>
+
+<style>
+  .hero {
+    background: var(--oscuro);
+    color: #ffffff;
+    border-radius: var(--radio);
+    padding: 36px 28px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 {
+    color: #ffffff;
+    margin: 0 0 12px;
+    font-size: 2rem;
+  }
+
+  .hero p {
+    max-width: 620px;
+    margin: 0 0 20px;
+    color: #e5e7eb;
+  }
+</style>

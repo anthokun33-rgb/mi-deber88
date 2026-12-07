@@ -1,0 +1,21 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ProductCard from "../components/ProductCard.astro";
+import { productos } from "../data/productos.js";
+---
+
+<Layout titulo="Productos" descripcion="Catálogo completo de Zapatos Venus Ecuador y Ropa Nike">
+  <h1>Catálogo Venus &amp; Nike</h1>
+  <p class="contador">Mostrando {productos.length} productos disponibles</p>
+
+  <div class="grilla">
+    {productos.map((producto) => <ProductCard {...producto} />)}
+  </div>
+</Layout>
+
+<style>
+  .contador {
+    color: var(--suave);
+    margin-bottom: 20px;
+  }
+</style>

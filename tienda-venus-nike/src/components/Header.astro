@@ -1,0 +1,83 @@
+---
+const rutaActual = Astro.url.pathname.replace(/(.)\/$/, "$1");
+
+const enlaces = [
+  { texto: "Inicio", href: "/" },
+  { texto: "Productos", href: "/productos" },
+  { texto: "Nosotros", href: "/nosotros" },
+];
+---
+
+<header class="encabezado">
+  <div class="barra">
+    <a class="marca" href="/">
+      <img src="/favicon.svg" alt="" width="36" height="36" />
+      <span>Venus &amp; Nike EC</span>
+    </a>
+
+    <nav aria-label="Principal">
+      <ul class="menu">
+        {
+          enlaces.map((enlace) => (
+            <li>
+              <a href={enlace.href} class={rutaActual === enlace.href ? "activo" : ""}>
+                {enlace.texto}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .encabezado {
+    background: var(--tarjeta);
+    border-bottom: 1px solid rgba(17, 24, 39, 0.1);
+  }
+
+  .barra {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--oscuro);
+    font-weight: 800;
+    font-size: 1.25rem;
+  }
+
+  .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 18px;
+  }
+
+  .menu a {
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .menu a:hover,
+  .menu a.activo {
+    background: var(--etiqueta-bg);
+    color: var(--principal);
+  }
+</style>

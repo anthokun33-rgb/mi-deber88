@@ -1,0 +1,32 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Beneficio from "../components/Beneficio.astro";
+---
+
+<Layout titulo="Nosotros" descripcion="Conoce nuestra tienda de Zapatos Venus Ecuador y Ropa Nike">
+  <h1>Sobre Venus &amp; Nike Ecuador</h1>
+  <p>
+    Somos una tienda multimarca dedicada a ofrecer lo mejor del calzado nacional
+    de Zapatos Venus (fabricado en Ecuador con estándares de durabilidad) junto con
+    indumentaria deportiva y accesorios originales de Nike para entrenamiento y uso diario.
+  </p>
+
+  <h2>¿Por qué comprar con nosotros?</h2>
+  <div class="grilla">
+    <Beneficio
+      icono="👟"
+      titulo="Calzado Nacional Venus"
+      texto="Respaldamos la industria ecuatoriana con líneas escolares, urbanas y deportivas de larga duración."
+    />
+    <Beneficio
+      icono="✔️"
+      titulo="Ropa Nike 100 % Original"
+      texto="Prendas con tecnología Dri-FIT y Fleece garantizadas para máximo confort."
+    />
+    <Beneficio
+      icono="🚚"
+      titulo="Envíos a todo el país"
+      texto="Despachos rápidos desde Cuenca hacia todas las provincias del Ecuador."
+    />
+  </div>
+</Layout>
